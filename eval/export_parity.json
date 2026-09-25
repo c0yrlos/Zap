@@ -1,0 +1,7 @@
+{
+ "positions": 11605,
+ "fp32_onnx_max_abs_logit_diff": 0.00010442733764648438,
+ "bf16_torch_argmax_agreement": 0.9999138302455838,
+ "fp32_onnx_argmax_agreement": 1.0,
+ "int8_onnx_argmax_agreement": 0.999138302455838
+}
